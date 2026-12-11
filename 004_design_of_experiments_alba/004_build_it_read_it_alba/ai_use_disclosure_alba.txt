@@ -1,19 +1,19 @@
-#AI USE DISCLOSURE
+AI USE DISCLOSURE
 
-##1. AI AND DIGITAL TOOLS USED
+1. AI AND DIGITAL TOOLS USED
 
-- **ChatGPT (OpenAI):** Used as an AI assistant to clarify the activity instructions, explain design of experiments concepts, interpret DOE Workbench results, understand statistical outputs such as ANOVA, model fit, residual diagnostics, and Box–Cox transformation, and explain the chemical meaning of the results. It was also used to help organize the information and improve the wording of the case study explanations and portfolio content.
-- **DOE Workbench:** Used to perform the design of experiments analysis, generate statistical results and diagnostic plots, and save the project files and reports required for the activity.
-- **Canva:** Used to arrange, format, and design the case sheets and digital portfolio.
+- ChatGPT (OpenAI): Used as an AI assistant to clarify the activity instructions, explain design of experiments concepts, interpret DOE Workbench results, understand statistical outputs such as ANOVA, model fit, residual diagnostics, and Box–Cox transformation, and explain the chemical meaning of the results. It was also used to help organize the information and improve the wording of the case study explanations and portfolio content.
+- DOE Workbench: Used to perform the design of experiments analysis, generate statistical results and diagnostic plots, and save the project files and reports required for the activity.
+- Canva: Used to arrange, format, and design the case sheets and digital portfolio.
 
-##2. STATEMENT
+2. STATEMENT
 
 I used ChatGPT as my only AI assistant while completing this activity. It provided explanations and guidance to help me understand the activity instructions, statistical results, and chemical concepts involved in the design of experiments. I also used DOE Workbench to conduct the required analyses and generate the reports, while Canva was used to prepare and organize the portfolio. ChatGPT's responses served as references for understanding and reviewing my work. I acknowledge the use of these tools in completing and preparing this activity.
 
-##3. TOOLS AND RESOURCES
+3. TOOLS AND RESOURCES
 
-OpenAI. (n.d.). *ChatGPT* [AI assistant]. https://chatgpt.com/
+OpenAI. (n.d.). ChatGPT [AI assistant]. https://chatgpt.com/
 
-DOE Workbench. (n.d.). *DOE Workbench* [Software].
+DOE Workbench. (n.d.). DOE Workbench [Software].
 
-Canva. (n.d.). *Canva* [Graphic design platform]. https://www.canva.com/
+Canva. (n.d.). Canva [Graphic design platform]. https://www.canva.com/
